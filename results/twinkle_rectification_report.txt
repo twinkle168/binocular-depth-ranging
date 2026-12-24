@@ -1,0 +1,13 @@
+Twinkle rectification check
+SIFT ratio matches: 1777
+fundamental-matrix inliers: 1388
+median absolute vertical error: 0.321 px
+mean absolute vertical error: 0.647 px
+90th-percentile absolute vertical error: 1.853 px
+matches within 1 px vertically: 83.5%
+matches within 2 px vertically: 90.6%
+median horizontal disparity: 370.84 px
+horizontal disparity 5-95%: 300.25 - 438.62 px
+SGBM/SIFT common samples: 1348 (97.1%)
+SGBM median absolute disparity error: 0.224 px
+SGBM samples within 2 px of SIFT: 95.9%

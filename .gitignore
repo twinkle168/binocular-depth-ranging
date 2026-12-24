@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+twinkle/
+twinkle_output/
+.env
+.DS_Store

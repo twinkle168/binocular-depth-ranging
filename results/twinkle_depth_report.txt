@@ -1,0 +1,22 @@
+Twinkle stereo depth report
+working image size: 1200 x 1600
+original focal length estimate: 3195.07 px
+working focal length estimate: 1248.08 px
+baseline: 0.1613 m
+camera: HUAWEI nova 12 Lite (nova 12 活力版) rear main camera
+EXIF physical focal length: 5.52 mm
+EXIF 35 mm-equivalent focal length: 27.0 mm
+SIFT ratio matches: 1631
+pose inliers: 1141
+usable triangulated 3D points: 1141
+mean reprojection error: 0.172 px
+3D depth range (5-95%): 0.5018 - 0.7071 m
+dense disparity search: 224 - 639 px
+dense SGBM block size: 7
+dense matching left padding: 640 px
+raw dense disparity valid pixels: 38.6% overall, 47.4% in possible overlap
+WLS dense disparity valid pixels: 59.8% overall, 73.6% in possible overlap
+raw dense depth range (5-95%): 0.4439 - 0.9155 m
+WLS dense depth range (5-95%): 0.4999 - 0.9662 m
+focal basis: EXIF 27 mm equivalent using the full-frame diagonal
+expected metric uncertainty: approximately 10% without calibration
